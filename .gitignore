@@ -1,0 +1,31 @@
+# Build outputs
+build/
+out/
+app/build/
+.gradle/
+.kotlin/
+captures/
+*.apk
+*.aab
+*.apk.idsig
+*.ap_
+*.dex
+*.class
+
+# Local config & signing secrets (NEVER commit!)
+local.properties
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+*.env
+keystore.properties
+google-services.json
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
